@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GymManagmentSystem.BLL/GymManagmentSystem.BLL.csproj" Id="dc4378dd-0ab4-4a5c-9dd7-d89bb52f12fa" />
+  <Project Path="GymManagmentSystem.DAL/GymManagmentSystem.DAL.csproj" Id="147a05f3-9e1c-45d5-92b6-fb69efe40e6b" />
+  <Project Path="GymManagmentSystem.MVC/GymManagmentSystem.PL.csproj" />
+</Solution>
